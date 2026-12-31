@@ -1,0 +1,8 @@
+{
+  "name": "Drop-in Korea",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:20",
+  "forwardPorts": [8080],
+  "portsAttributes": { "8080": { "label": "Drop-in Korea", "onAutoForward": "openPreview" } },
+  "postCreateCommand": "cd backend && [ -f .env ] || cp .env.example .env",
+  "customizations": { "vscode": { "extensions": ["bierner.markdown-mermaid"] } }
+}

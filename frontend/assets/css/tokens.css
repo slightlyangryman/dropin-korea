@@ -1,0 +1,25 @@
+/* ───── Design tokens — 색·간격·반경은 여기서만 수정 ───── */
+:root {
+  --brand: #12756A; --brand-600: #0E5F56; --brand-50: #E7F4F2;
+  --accent: #FF6B4A; --accent-50: #FFF0EC;
+  --ok: #1A8F4C; --ok-50: #E8F6EE; --warn: #B7791F; --warn-50: #FFF6E5; --danger: #C53030; --danger-50: #FDECEC; --info: #2B6CB0; --info-50: #EBF4FF;
+  --bg: #F7F8FA; --surface: #FFFFFF; --surface-2: #F1F3F6; --line: #E3E6EB;
+  --text: #15191E; --text-2: #4A5361; --text-3: #7A8494;
+  --radius: 14px; --radius-sm: 10px; --radius-lg: 20px; --pill: 999px;
+  --shadow-1: 0 1px 2px rgba(16,24,40,.06), 0 1px 3px rgba(16,24,40,.08);
+  --shadow-2: 0 8px 24px rgba(16,24,40,.10);
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px;
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", Roboto, sans-serif;
+  --header-h: 64px; --maxw: 1200px;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --brand: #3CC2B0; --brand-600: #5BD3C3; --brand-50: #12312D; --accent-50: #3A2019;
+    --ok-50: #13301F; --warn-50: #33270F; --danger-50: #3A1717; --info-50: #142A45;
+    --bg: #0F1216; --surface: #171B21; --surface-2: #1F242C; --line: #2A313B;
+    --text: #EEF1F5; --text-2: #B7C0CC; --text-3: #8792A2;
+    --shadow-1: 0 1px 2px rgba(0,0,0,.4); --shadow-2: 0 8px 24px rgba(0,0,0,.45);
+    color-scheme: dark;
+  }
+}

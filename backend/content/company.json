@@ -1,0 +1,15 @@
+{
+  "_comment": "⚠ 실제 사업자 정보로 교체하세요. 대괄호 [ ] 값은 화면에 '입력 필요'로 강조 표시됩니다.",
+  "serviceName": "Drop-in Korea",
+  "name": "[상호]",
+  "nameEn": "[Company name]",
+  "ceo": "[대표자명]",
+  "address": "[사업장 주소]",
+  "brn": "[사업자등록번호]",
+  "ecommerceRegNo": "[통신판매업 신고번호]",
+  "phone": "[고객센터 전화]",
+  "email": "[support@your-domain.com]",
+  "hours": "10:00–18:00 KST (Mon–Fri)",
+  "hostingProvider": "[호스팅 서비스 제공자]",
+  "privacyOfficer": { "name": "[개인정보 보호책임자]", "email": "[privacy@your-domain.com]" }
+}
